@@ -1,0 +1,45 @@
+Jane Smith
+jane.smith@email.com
++1 (555) 123-4567
+San Francisco, CA, USA
+https://linkedin.com/in/janesmith
+https://github.com/janesmith
+
+Summary
+Results-driven software engineer with 6 years of experience designing and
+building scalable backend systems. Passionate about clean code, distributed
+architecture, and mentoring junior engineers.
+
+Education
+Massachusetts Institute of Technology (MIT)
+Bachelor of Science in Computer Science
+2010 - 2014
+
+Stanford University
+Master of Science in Software Engineering
+2014 - 2016
+
+Work Experience
+Senior Software Engineer @ Acme Corporation
+2019 - Present
+- Led migration of monolithic Java service to microservices (Rust + gRPC).
+- Reduced p99 latency by 40% through query optimization.
+- Mentored 3 junior engineers and conducted weekly code reviews.
+
+Software Engineer @ DataFlow Inc
+2016 - 2019
+- Built real-time data pipeline processing 1M events/day (Kafka + Spark).
+- Designed REST APIs consumed by 5 mobile teams.
+- Authored internal SDK used across 12 repositories.
+
+Skills
+Rust, Python, Java, Go, Docker, Kubernetes, PostgreSQL, Redis, Kafka,
+gRPC, REST API Design, CI/CD, Terraform, AWS, GCP, Git, Linux
+
+Languages
+English (Native), Spanish (Intermediate), Mandarin (Basic)
+
+Certifications
+AWS Certified Solutions Architect – Associate
+Google Cloud Professional Data Engineer
+Certified Kubernetes Administrator (CKA)

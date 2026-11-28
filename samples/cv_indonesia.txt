@@ -1,0 +1,45 @@
+Budi Santoso
+budi.santoso@email.co.id
++62 812-3456-7890
+Jakarta Selatan, DKI Jakarta, Indonesia
+https://linkedin.com/in/budisantoso
+https://github.com/budisantoso
+
+Profil
+Pengembang perangkat lunak berpengalaman dengan 5 tahun pengalaman di
+bidang pengembangan aplikasi web dan mobile. Terbiasa bekerja dalam tim
+Agile dan berkomitmen untuk menghasilkan kode berkualitas tinggi.
+
+Pendidikan
+Universitas Indonesia
+Sarjana Teknik Informatika (S1)
+2013 - 2017
+
+Institut Teknologi Bandung
+Magister Ilmu Komputer (S2)
+2017 - 2019
+
+Pengalaman Kerja
+Software Engineer @ PT Teknologi Maju Indonesia
+2019 - Sekarang
+- Membangun sistem manajemen inventaris berbasis microservices menggunakan Go dan Docker.
+- Mengintegrasikan payment gateway (Midtrans, GoPay) untuk platform e-commerce.
+- Meningkatkan performa query database sebesar 60% melalui optimisasi indeks.
+
+Junior Developer @ CV Digital Nusantara
+2017 - 2019
+- Mengembangkan fitur-fitur baru pada aplikasi Android menggunakan Kotlin.
+- Menulis unit test dengan coverage minimal 80%.
+- Berkolaborasi dengan tim desainer UI/UX untuk implementasi Figma mockup.
+
+Keahlian
+Java, Kotlin, Go, Python, JavaScript, TypeScript, React, Node.js,
+PostgreSQL, MySQL, MongoDB, Redis, Docker, Kubernetes, Git, Jenkins, AWS
+
+Bahasa yang Dikuasai
+Indonesia (Native), Inggris (Aktif), Mandarin (Pasif)
+
+Sertifikasi
+Google Associate Android Developer
+AWS Certified Developer – Associate
+Dicoding Back-End Developer Expert
